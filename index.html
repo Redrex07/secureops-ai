@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SecureOps AI</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+body{
+background:#020617;
+color:white;
+}
+.glass{
+background:rgba(255,255,255,0.05);
+backdrop-filter: blur(10px);
+border:1px solid rgba(255,255,255,0.1);
+}
+</style>
+
+</head>
+
+<body class="flex">
+
+<!-- Sidebar -->
+<div class="w-64 min-h-screen glass p-4">
+
+<h1 class="text-xl font-bold mb-6 text-blue-400">
+SecureOps AI
+</h1>
+
+<ul class="space-y-3">
+
+<li class="hover:text-blue-400 cursor-pointer">Dashboard</li>
+<li class="hover:text-blue-400 cursor-pointer">Projects</li>
+<li class="hover:text-blue-400 cursor-pointer">Clients</li>
+<li class="hover:text-blue-400 cursor-pointer">Security Alerts</li>
+<li class="hover:text-blue-400 cursor-pointer">Risk Intelligence</li>
+<li class="hover:text-blue-400 cursor-pointer">Developer Monitor</li>
+<li class="hover:text-blue-400 cursor-pointer">E-commerce Security</li>
+<li class="hover:text-blue-400 cursor-pointer">Automation</li>
+<li class="hover:text-blue-400 cursor-pointer">Analytics</li>
+<li class="hover:text-blue-400 cursor-pointer">Settings</li>
+
+</ul>
+</div>
+
+<!-- Main -->
+<div class="flex-1 p-6">
+
+<!-- Header -->
+<div class="flex justify-between items-center mb-6">
+
+<input class="bg-slate-900 p-2 rounded w-1/3"
+placeholder="Search..." />
+
+<div class="flex gap-4">
+<div>🔔</div>
+<div>👤</div>
+</div>
+
+</div>
+
+<!-- Cards -->
+<div class="grid grid-cols-4 gap-4 mb-6">
+
+<div class="glass p-4 rounded">
+<h3>Total Projects</h3>
+<p class="text-2xl font-bold text-blue-400">24</p>
+</div>
+
+<div class="glass p-4 rounded">
+<h3>Active Clients</h3>
+<p class="text-2xl font-bold text-purple-400">12</p>
+</div>
+
+<div class="glass p-4 rounded">
+<h3>Security Alerts</h3>
+<p class="text-2xl font-bold text-red-400">8</p>
+</div>
+
+<div class="glass p-4 rounded">
+<h3>Risk Score</h3>
+<p class="text-2xl font-bold text-yellow-400">67%</p>
+</div>
+
+</div>
+
+<!-- AI Panel -->
+<div class="grid grid-cols-2 gap-4">
+
+<div class="glass p-4 rounded">
+<h2 class="text-lg mb-2">AI Recommendations</h2>
+<ul class="text-sm space-y-2">
+<li>Enable firewall for Project Alpha</li>
+<li>High risk client detected</li>
+<li>Suspicious login blocked</li>
+<li>Update dependencies</li>
+</ul>
+</div>
+
+<div class="glass p-4 rounded">
+<h2 class="text-lg mb-2">Recent Activity</h2>
+<ul class="text-sm space-y-2">
+<li>New project created</li>
+<li>Client onboarded</li>
+<li>Risk score updated</li>
+<li>Security scan completed</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
